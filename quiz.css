@@ -1,0 +1,199 @@
+*{
+	margin:0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+ul{
+  list-style: none;
+  background-color: #385f4a;
+
+}
+
+
+ul li{
+  display: inline-block;
+  position: relative;
+}
+
+ul li a{
+  display: block;
+  padding: 20px 25px;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  font-size: 22px; 
+  font-family: Didot;
+
+}
+
+ul li ul.d li{
+  display: block;
+}
+
+ul li ul.d {
+  width: 100%;
+  background: #385f4a;
+  position: absolute;
+  z-index: 999;
+  display: none;
+}
+
+ul li a:hover {
+  background: #254b37;
+  transition: 0.7s all;
+ 
+
+}
+
+ul li:hover ul.d {
+    display: block;
+
+}
+
+form {
+  text-align: left;
+
+
+}
+
+input[type="search"]{
+  font-size: 17px;
+  border: 3px solid black;
+  margin-top: 15px; 
+  border-radius: 20px;
+
+}
+
+
+
+
+p{
+  color: black;
+  font-family: consolas;
+  font-size: 30px;
+  margin-top: 5%;
+  text-align: justify;
+}
+
+
+
+
+@font-face{
+  font-family: "Amira";
+  src: url('Amira.ttf');
+
+}
+
+body{
+	background-image: url(gif_RaniRamli.gif); 
+	background-size: 1280px;	
+	font-family: arial;
+	background-attachment: fixed;
+
+}
+
+.cont{
+	width: 90%;
+	max-width: 1400px;
+	margin: auto;
+}
+
+h1{
+	color: black; 
+	margin: 20px 0;
+  	padding-bottom: 20px;
+  	border-bottom: 1px dashed gray;
+
+}
+
+
+
+h1 span:nth-child(1) {
+	font-weight: normal;
+	color: white;
+	font-family: georgia;
+
+}
+
+h2{
+	font-family: Amira;
+	font-size: 40px;
+	color: white; 
+	width: 350px;
+	padding: 0 0.5em 0em;
+}
+
+
+.carte-cont{
+	display: inline-grid;
+	grid-template-columns: repeat(auto-fill, minmax(350px,1fr));
+	grid-gap: 30px;
+	margin:10px 10px; 
+}
+
+.carte-wapper{
+	position: relative;
+	min-height: 350px;
+	perspective: 2600px;
+	perspective-origin: top;
+
+}
+
+.carte-wapper:hover .carte{
+	transform: rotateY(180deg);
+
+}
+
+.carte{
+	position: relative;
+	height: 100%;
+	transform-style: preserve-3d; 
+	transition: transform 0.8s cubic-bezier(0.86,0,0.07,1);
+	color: white;
+	font-weight: bold;
+}
+
+.carterec, .carteverso{
+	position: absolute;
+	height: 100%;
+	width:100%;
+	padding: 30px;
+	border-radius: 8px;
+	backface-visibility: hidden;
+	-webkit-backface-visibility: hidden; 
+}
+
+.carterec{
+	background: #e4d07f;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+
+}
+
+.carte-wapper:nth-child(even).carterec{
+	background-color: black;
+
+}
+
+.carterec p{
+	font-size: 25px;
+	line-height: 35px;
+}
+
+.carteverso{
+	background: #f3cd2f;
+	transform: rotateY(180deg);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+}
+
+.carte-wapper:nth-child(even).carteverso{
+	background-color: black;
+
+}
+
+

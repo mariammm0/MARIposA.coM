@@ -1,0 +1,116 @@
+/*ensemble de la page par défaut*/
+*{
+	padding: 0; 
+	margin:0;
+}
+
+
+/*mise en page de la barre de navigation*/
+ul{
+	list-style: none;
+	background-color: #385f4a;
+}
+
+ul li{
+	display: inline-block;
+	position: relative;
+}
+
+ul li a{
+	display: block;
+	padding: 20px 25px;
+	color: white;
+	text-decoration: none;
+	text-align: center;
+	font-size: 22px; 
+	font-family: Didot;
+}
+
+ul li ul.d li{
+	display: block;
+}
+
+ul li ul.d {
+	width: 100%;
+	background: #385f4a;
+	position: absolute;
+	z-index: 999;
+	display: none;
+}
+
+ul li a:hover {
+	background: #254b37;
+	transition: 0.7s all;
+}
+
+ul li:hover ul.d {
+		display: block;
+
+}
+
+
+/*barre de recherche*/
+form {
+	text-align: right;
+}
+
+input[type="search"]{
+	font-size: 17px;
+	border: 3px solid black;
+	margin-top: 15px; 
+	border-radius: 20px;
+}
+
+
+/*mise en page du contenu*/
+body{
+	background-image: url(gif_RaniRamli.gif);
+	background-size: 1280px;	
+	font: 400 1em/1.5 "Neuton"; 
+	color: white; 
+	text-align: center; 
+	margin: 0 ;
+
+}
+
+p {
+	text-transform: uppercase;
+	letter-spacing: .5em;
+	display: inline-block;
+	border: 4px double white;
+	border-width: 4px 0;
+	padding: 1.5em 0em;
+	position: absolute;
+	top: 18%;
+	left: 50%;
+	width: 40em;
+	margin: 0 0 0 -20em;
+}
+  
+ span {
+
+  	font: 700 4em/1 "Oswald", sans-serif;
+  	letter-spacing: 0;
+  	padding: .25em 0 .325em;
+	display: block;
+	 margin: 0 auto;
+  	text-shadow: 0 0 80px rgba(255,255,255,.5);  
+
+}
+
+h2{
+	font-family: Amira;
+	font-size: 40px;
+	color: white; 
+	width: 400px;
+}
+
+/*importer une police*/
+@font-face{
+	font-family: "Amira";
+	src: url('Amira.ttf');
+
+}
+
+
+
